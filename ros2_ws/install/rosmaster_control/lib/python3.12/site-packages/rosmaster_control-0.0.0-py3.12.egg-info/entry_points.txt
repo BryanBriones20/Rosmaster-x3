@@ -1,0 +1,2 @@
+[console_scripts]
+rosmaster_driver = rosmaster_control.rosmaster_driver:main
