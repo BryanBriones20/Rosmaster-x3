@@ -53,7 +53,6 @@ Para encontrar la dirección IP de la raspberry debe de asegurarse de estar cone
 1. En la terminal de su ordenado ejecutar el siguiente comando
    ```
    ssh pi@<Direccion_IP_Raspverry>
-   
    ```
 2. Luego se le pedirá que ingrese la contraseña que usted configuró desde el imager
    
