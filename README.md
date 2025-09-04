@@ -7,8 +7,25 @@ Aquí se documenta el procedimiento completo seguido para la implementación del
 
 ## Configuración de la Raspberry Pi 5
 
-El **Rosmaster X3** incorpora un **módulo de expansión** encargado de gestionar los motores, buzzer, servomotores y otros periféricos.  
-Dicho módulo utiliza un **microcontrolador STM32**, el cual ya cuenta con una programación de fábrica para manejar las funciones básicas del robot.
+Para la implementación del proyecto se utilizó una **Raspberry Pi 5**, que actuará como la unidad central de procesamiento del robot.  
+El primer paso consiste en preparar la tarjeta microSD con el sistema operativo.
 
-La incorporación de la **Raspberry Pi 5** tiene como objetivo proporcionar **autonomía** al robot, permitiéndole ejecutar tareas de navegación de manera independiente.  
-Para este proyecto se instalará **Ubuntu 24.04 Server**, sobre el cual se implementará **ROS 2**, que será la plataforma principal de control y comunicación entre los distintos nodos del sistema.
+### 1. Instalación de Raspberry Pi Imager
+
+Existen dos formas principales de instalar el Imager, dependiendo del sistema operativo desde donde se realice la preparación de la microSD:
+
+#### 🔹 En Windows
+1. Ir a la página oficial de [Raspberry Pi Imager](https://www.raspberrypi.com/software/).  
+2. Descargar el instalador para Windows.  
+3. Ejecutar el archivo `.exe` y seguir el asistente de instalación.
+
+#### 🔹 En Ubuntu (desde la terminal)
+En distribuciones basadas en Ubuntu/Debian se puede instalar con:
+```bash
+sudo apt update
+sudo apt install rpi-imager
+```
+una vez instalado el imager se puede abrir ejecutando : 
+```
+rpi-imager
+```
